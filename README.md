@@ -1,6 +1,8 @@
 # Model financijske i operativne analitike: Simulacija poslovanja u djelatnosti detaljnog čišćenja i uređivanja vozila
 Cjelovit, dinamičan i kvantitativno napredan poslovni i financijski model izrađen u Excelu za potrebe auto detailing salona. 
-Podatci su simulirani radi demonstracije, metodologija, matematičke formule i ekonometrijske strukture postavljene su prema realnim tržišnim i operativnim uvjetima.
+Podatci su simulirani radi demonstracije. 
+
+Metodologija, matematičke formule i ekonometrijske strukture postavljene su prema realnim tržišnim i operativnim uvjetima.
 Model povezuje operativne podatke, stohastičke simulacije, ponašanje kupaca, cjenovnu osjetljivost, analizu troškova te napredne statističke i predikcijske metode u svrhu optimizacije poslovanja i upravljanja rizikom.
 
 **1. Stohastičko modeliranje i raspodjela potražnje:** Modeliranje vjerojatnosti odabira umjesto fiksne nasumičnosti, ugrađene su realistične težine potražnje (npr. 60% vjerojatnosti za osnovne pakete, 5% za najskuplji paket, uz odgovarajuće ponderiranje po veličini vozila.
