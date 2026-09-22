@@ -42,5 +42,7 @@ Model povezuje operativne podatke, stohastičke simulacije, ponašanje kupaca, c
 *Nadzorna ploča (Dashboard):* Interaktivni pregled ključnih pokazatelja (KPIs) poput ukupnih prihoda, rashoda, neto profita, te bruto/neto satnica.
 
 **Simulirano je 365 transakcija u 2 godine što označava 0,5 auti po danu**
+**Raspodjela težina prema uslugama od najjeftinije prema najskuplje su: 60%, 20%, 15%, 5%**
+**Raspodjela težina prema veličini auta od manjeg do većeg su: 50%, 30%, 20%**
 
 **Podaci u modelu su sintetički i nasumično generirani. Pritiskom na tipku F9 u Excelu ili promjenom bilo koje ćelije, sve se funkcije automatski preračunavaju te daju uvid u potpuno nove scenarije poslovanja u realnom vremenu.**
