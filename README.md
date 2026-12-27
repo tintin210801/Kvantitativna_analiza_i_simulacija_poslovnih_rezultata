@@ -1,4 +1,6 @@
 # Model financijske i operativne analitike: Simulacija poslovanja u djelatnosti detaljnog čišćenja i uređivanja vozila
+**Projekt je još u tijeku, nije gotov do kraja**
+
 Kvantitativni poslovni i financijski model izrađen u Excelu za potrebe auto detailing salona. 
 Podatci su simulirani radi demonstracije. 
 
