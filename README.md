@@ -1,13 +1,13 @@
 # Model financijske i operativne analitike: Simulacija poslovanja u djelatnosti detaljnog čišćenja i uređivanja vozila
-Cjelovit, dinamičan i kvantitativno napredan poslovni i financijski model izrađen u Excelu za potrebe auto detailing salona. 
+Kvantitativni poslovni i financijski model izrađen u Excelu za potrebe auto detailing salona. 
 Podatci su simulirani radi demonstracije. 
 
 Metodologija, matematičke formule i ekonometrijske strukture postavljene su prema realnim tržišnim i operativnim uvjetima.
-Model povezuje operativne podatke, stohastičke simulacije, ponašanje kupaca, cjenovnu osjetljivost, analizu troškova te napredne statističke i predikcijske metode u svrhu optimizacije poslovanja i upravljanja rizikom.
+Model povezuje operativne podatke, stohastičke simulacije, ponašanje kupaca, cjenovnu osjetljivost, analizu troškova te  statističke i predikcijske metode u svrhu optimizacije poslovanja i upravljanja rizikom.
 
 **1. Stohastičko modeliranje i raspodjela potražnje:** Modeliranje vjerojatnosti odabira umjesto fiksne nasumičnosti, ugrađene su realistične težine potražnje (npr. 60% vjerojatnosti za osnovne pakete, 5% za najskuplji paket, uz odgovarajuće ponderiranje po veličini vozila.
 
-**Monte Carlo simulacija:** Tisuće automatiziranih iteracija s dinamičkim osvježavanjem za izradu distribucije vjerojatnosti mjesečnih prihoda i profita. 
+**Monte Carlo simulacija:** Tisuće automatiziranih iteracija s dinamičkim osvježavanjem za izradu distribucije vjerojatnosti mjesečnih prihoda i profita.
 
 **Kvantifikacija rizika (Value at Risk - VaR):** Izračun maksimalnog očekivanog gubitka/rizika pri razinama povjerenja od 95% i 99%.
 
@@ -19,7 +19,7 @@ Model povezuje operativne podatke, stohastičke simulacije, ponašanje kupaca, c
 
 **3. Ekonometrija i analiza osjetljivosti** 
 
-*OLS regresijska analiza:* Multivarijantni model koji ispituje utjecaj strukture usluga i veličine vozila na ukupni neto profit ($R^2 = 0,97$).
+*OLS regresijska analiza:* Multivarijantni model koji ispituje utjecaj strukture usluga i veličine vozila na ukupni neto profit.
 
 *Logaritamska cjenovna elastičnost potražnje:* Analiza osjetljivosti kupaca na promjenu cijena po kategorijama usluga i vozila s izračunom očekivanog gubitka/dobitka u potražnji i prihodima.
 
